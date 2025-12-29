@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    transition: background-color 0.3s;
+}
+
+button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+/* Светофор */
+.traffic {
+    width: 100px;
+    padding: 10px;
+    background: #222;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.lamp {
+    width: 60px;
+    height: 60px;
+    margin: 10px auto;
+    background: #555;
+    border-radius: 50%;
+}
+
+/* Включённые лампы */
+.red.on {
+    background: red;
+}
+
+.yellow.on {
+    background: yellow;
+}
+
+.green.on {
+    background: green;
+}
+  
